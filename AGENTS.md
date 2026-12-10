@@ -24,3 +24,8 @@
 ## Publicação
 - O usuário descreveu a base como privada, mas a consulta de 2026-12-10 mostrou o repositório público e vazio.
 - O usuário autorizou explicitamente a publicação destes arquivos no repositório público em 2026-12-10. A antiga descrição como privado não impede esta importação autorizada.
+
+## Refinamento na conversa
+- O mundo se chama Avatar: A Era da Fome. Consultar também cenario/A-Era-da-Fome.md e cenario/Cronologia.md quando o trabalho envolver sua história.
+- O usuário definiu que novos pontos devem ser refinados na conversa e só enviados ao repositório quando ele avisar. Não publicar automaticamente cada nova resposta.
+- Em 2026-12-10 ele autorizou registrar o conjunto discutido até “isso que mandei ate agora e definimos atualize nos arquivos”. Essa autorização não elimina a preferência por aguardar novo aviso nos refinamentos posteriores.

@@ -1,14 +1,15 @@
-# Contexto do Avatar RPG
+# Contexto — Avatar: A Era da Fome
 
 ## Finalidade
-Repositório permanente do universo autoral de Avatar RPG. O autor quer continuidade entre trabalhos, consulta das fontes antes da criação e preservação de suas decisões.
+Repositório permanente do universo autoral **Avatar: A Era da Fome**. O autor quer continuidade entre trabalhos, consulta das fontes antes da criação e preservação de suas decisões.
 
 ## Estado desta importação — 2026-12-10
 - Repositório indicado: doonms/Avatar-RPG. Na consulta anterior à primeira importação estava público e vazio. A base já foi publicada, com AGENTS.md e CONTEXTO.md.
 - Recebidos: Sion.txt, Shien.txt, Rudeus-Ryu.txt, modelos-de-formatação-do-scribe-pf2e.txt e, posteriormente, Osel.txt.
 - O mestre confirmou explicitamente a aprovação das três histórias nesta conversa. Elas compõem o cânone autoral aprovado; suas perspectivas e incertezas narrativas continuam atribuídas aos personagens.
 - O projeto ChatGPT foi indicado como outra fonte, mas seu conteúdo não pôde ser lido. Não presumir que o material daqui o representa integralmente.
-- Não há referências visuais neste lote. Não há sistema mecânico, época, cronologia geral ou relação com eventos oficiais definidos nestas fontes.
+- Não há referências visuais nem sistema mecânico definidos. Há uma cronologia autoral relativa, consolidada em cenario/Cronologia.md; datas absolutas e relação com acontecimentos oficiais ainda não foram definidas.
+- As definições posteriores do mestre sobre Amek, Sektan, Tai Bai e Makupor foram registradas em fontes/conversas/2026-12-10-era-da-fome.md por autorização explícita.
 
 ## Grupo confirmado
 - Sion, Shien e Rudeus foram confirmados como personagens jogadores da campanha.
@@ -20,8 +21,17 @@ Repositório permanente do universo autoral de Avatar RPG. O autor quer continui
 - Sion valoriza aventuras, liberdade, união das nações e a força da dominação da terra. Conhece Karthus; notas do mestre descrevem um braço de metal líquido e uma personalidade brincante.
 - Shien nasceu na Nação do Fogo. Foi criado com disciplina e cuidado pelos pais, viveu o naufrágio do navio do pai e relata chamas violetas. Deseja conhecer as quatro nações.
 - Rudeus Ryu foi sequestrado na infância, resgatado por vigilantes e acolhido em Makupor por Mei Ryu, dobradora de terra. Ele é dobrador de fogo; Taro é seu melhor amigo. Sua origem biológica e a natureza de Tai Bai são mistérios na perspectiva dele.
-- Makupor e Tai Bai aparecem somente no relato de Rudeus neste lote. O mestre confirmou que já possui uma definição e que enviará seu material; não antecipar essa revelação.
+- O mestre definiu a origem de Makupor: ilha oceânica inacessível por barco, fundada por Tai Bai e Sektan para acolher crianças, que podem crescer e permanecer. O acesso ocorre por caravanas de bisões voadores dos monges do ar. As suspeitas de Rudeus sobre a cidade continuam perspectivas dele.
 - As preferências de mesa registradas são do jogador de Rudeus, sem confirmação de que representem todo o grupo.
+
+## História e sucessão confirmadas
+- Amek, Avatar da Água, viveu numa época de relativa paz, sem saber dos sequestros secretos e da exploração de pessoas por agentes de diferentes nações com interesses comuns, sem organização única.
+- Após a morte de Amek, nasceu Sektan, Avatar da Terra. Ela e Tai Bai foram escravizados em combates numa divisão da Nação do Fogo. Ao despertar, ela destruiu o acampamento; não foi reconhecida como Avatar e foi julgada como assassina, num julgamento considerado justo por aquela nação.
+- Os dois fundaram Makupor, descobriram uma forma de dobradores de terra viverem indefinidamente e passaram 300 anos na ilha.
+- Infeliz, culpada e com remorso, Sektan encerrou a própria vida, deixando uma carta que fazia Tai Bai prometer guiar o próximo Avatar.
+- Tai Bai encontrou o sucessor do Fogo ainda bebê e o criou como filho. Após um ano juntos, um espírito matou a criança diante dele. Esse espírito será o vilão principal; seus detalhes ainda não foram definidos.
+- **Amek (Água) → Sektan (Terra) → criança ainda sem nome (Fogo) → Osel (Ar)**. Osel é o sucessor imediato da criança. Ainda não foi definido se Tai Bai já o encontrou ou conhece sua identidade.
+- O significado da Fome no título ainda não foi explicado. O método de longevidade, a causa da inacessibilidade por barco e o funcionamento das estátuas permanecem em aberto.
 
 ## Convenções de conhecimento
 - **Oficial:** informação do universo publicado de Avatar, com fonte identificada. Nenhuma fonte oficial externa foi consultada nesta etapa.

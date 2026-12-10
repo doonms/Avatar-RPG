@@ -30,3 +30,22 @@ Registrar aqui a resposta do autor, fonte e efeito da decisão. Se substituir um
 - Em resposta à pergunta sobre Sion, Shien e Rudeus, o mestre disse: “sim eles são os jogores”. Registrar que são personagens jogadores da mesma campanha.
 - A resposta não esclareceu o local inicial. Não tratar Makupor como início confirmado para todos.
 - A condição de Avatar vem da mensagem do mestre; a história enviada descreve a maestria do ar, sem detalhar descoberta, outros elementos ou Estado Avatar.
+
+## 2026-12-10 — Consolidação de Avatar: A Era da Fome
+**Fonte:** [Mensagens do mestre](fontes/conversas/2026-12-10-era-da-fome.md).
+- Nome do mundo: Avatar: A Era da Fome.
+- Era de Amek relativamente pacífica; exploração humana secreta por agentes com interesses comuns, sem organização única. Amek desconhecia essas práticas.
+- Amek morreu antes de Sektan nascer. Sektan era sua sucessora da Terra.
+- Tai Bai e Sektan sobreviveram a cativeiro e combates na Nação do Fogo. Sektan destruiu o acampamento ao despertar como Avatar, foi julgada como assassina e não foi reconhecida como Avatar. O julgamento foi justo para aquela nação.
+- Fundaram Makupor: ilha oceânica inacessível por barco; acolhimento de crianças, com permanência permitida depois de crescer. Transporte por caravanas de bisões voadores dos monges do ar.
+- Descobriram uma forma de dobradores de terra viverem indefinidamente e passaram 300 anos na ilha.
+- Sektan encerrou a própria vida e deixou a promessa de Tai Bai guiar seu sucessor.
+- Tai Bai acolheu o sucessor do Fogo ainda bebê e o criou como filho. Um espírito matou a criança após um ano juntos, diante de Tai Bai. Esse espírito será o vilão principal.
+- Osel é a reencarnação imediatamente seguinte: Amek (Água) → Sektan (Terra) → criança ainda sem nome (Fogo) → Osel (Ar).
+- Esses dados complementam o relato de Rudeus; não tornam suas suspeitas verdade objetiva nem lhe conferem automaticamente conhecimento da história.
+- Superada a pendência de receber uma primeira definição autoral de Makupor e Tai Bai. Continuam abertas as lacunas registradas em PENDENCIAS.md.
+
+## 2026-12-10 — Fluxo de refinamento e publicação
+- O usuário pediu que o refinamento acontecesse na conversa, sem novas publicações até seu aviso.
+- Posteriormente autorizou este conjunto: “isso que mandei ate agora e definimos atualize nos arquivos”.
+- Esta autorização cobre as definições discutidas até essa mensagem. Novas ideias continuam em refinamento na conversa até novo pedido para atualizar os arquivos.

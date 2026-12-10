@@ -1,8 +1,8 @@
-# Avatar RPG
+# Avatar: A Era da Fome
 
-Base de conhecimento em formação, organizada a partir de cinco arquivos enviados pelo autor.
+Base de conhecimento em formação, organizada a partir de cinco arquivos enviados pelo autor e das definições do mestre nesta conversa.
 
-**Estado:** base inicial ampliada com Osel, confirmado pelo mestre como personagem jogador e Avatar. As histórias de Sion, Shien e Rudeus já haviam sido aprovadas; publicação no repositório público autorizada. Nenhum conteúdo do projeto ChatGPT foi importado pelo link.
+**Estado:** origem de Makupor e sequência Amek → Sektan → criança do Fogo → Osel consolidadas como cânone autoral confirmado. Publicação desta atualização autorizada pelo mestre. Nenhum conteúdo do projeto ChatGPT foi importado pelo link.
 
 ## Comece por aqui
 - [Instruções de trabalho](AGENTS.md)
@@ -16,7 +16,11 @@ Base de conhecimento em formação, organizada a partir de cinco arquivos enviad
 - [Sion](personagens/Sion.md)
 - [Shien](personagens/Shien.md)
 - [Rudeus Ryu](personagens/Rudeus-Ryu.md)
-- [Makupor e Tai Bai — informações na perspectiva de Rudeus](cenario/Makupor.md)
+- [A Era da Fome — história do mundo](cenario/A-Era-da-Fome.md)
+- [Cronologia e sucessão de Avatares](cenario/Cronologia.md)
+- [Makupor — definições do mestre e perspectiva de Rudeus](cenario/Makupor.md)
+- [Tai Bai](personagens/Tai-Bai.md)
+- [Sektan](personagens/Sektan.md)
 - [Preferências de mesa documentadas](campanha/Preferencias-de-mesa.md)
 - [Guia do modelo Scribe](referencias/Scribe.md)
 

@@ -1,6 +1,6 @@
 # Osel
 
-**Fontes:** [Osel.txt](../fontes/originais/Osel.txt) e confirmação direta do mestre nesta conversa em 2026-12-10: “ele é o avatar ele tambem é jogador”.
+**Fontes:** [Osel.txt](../fontes/originais/Osel.txt) e confirmações diretas do mestre nesta conversa em 2026-12-10: “ele é o avatar ele tambem é jogador”, complementadas pelas [definições de A Era da Fome](../fontes/conversas/2026-12-10-era-da-fome.md).
 
 **Papel confirmado pelo mestre:** personagem jogador e Avatar da campanha. A história recebida descreve sua trajetória como mestre do ar; não menciona a descoberta da condição de Avatar.
 
@@ -24,12 +24,17 @@ Depois de reencontrá-los, explorou uma cidade e visitou um bordel clandestino. 
 
 A história termina com Osel numa cela. Não foi confirmado que essa seja a cena inicial da campanha ou que a prisão fique em Makupor.
 
-## Condição de Avatar e lacunas
-O mestre confirmou que Osel é o Avatar. Ainda não foram definidos neste material:
+## Condição de Avatar e sucessão
+O mestre confirmou que Osel é o Avatar e a reencarnação imediatamente seguinte à criança do Fogo acolhida por Tai Bai e morta por um espírito. A sequência é **Amek (Água) → Sektan (Terra) → criança ainda sem nome (Fogo) → Osel (Ar)**. Tai Bai presenciou o assassinato da criança.
+
+Ainda não foi confirmado se Tai Bai já encontrou Osel ou sabe de sua identidade.
+
+## Lacunas
+ Ainda não foram definidos neste material:
 - Se ele já sabe disso e quem mais conhece sua identidade.
 - Quais elementos além do ar já consegue dobrar.
 - Seu acesso ao Estado Avatar ou às vidas passadas.
-- Idade, época e posição no ciclo de Avatares.
+- Idade, datas absolutas e relação com a cronologia oficial de Avatar.
 - Funcionamento da técnica de desarmar dobradores.
 
 A ausência da condição de Avatar no relato não é, por si só, contradição: o arquivo pode narrar apenas parte da história. Não inventar uma explicação para essa ausência.
