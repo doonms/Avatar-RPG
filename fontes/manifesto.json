@@ -1,0 +1,25 @@
+{
+  "recebido_em": "2026-12-10",
+  "arquivos": {
+    "modelos-de-formatação-do-scribe-pf2e.txt": {
+      "arquivo": "fontes/originais/modelos-de-formatação-do-scribe-pf2e.txt",
+      "sha256": "6e44d43984025c7c41064ba92dc5f89f61671a52c11cdb9e6529f3c847cd5100",
+      "bytes": 17178
+    },
+    "Sion.txt": {
+      "arquivo": "fontes/originais/Sion.txt",
+      "sha256": "836922fc581b5308c94b3cfcced3eb3ac18db2402e9ec0901ef26b2214422de3",
+      "bytes": 882
+    },
+    "Shien.txt": {
+      "arquivo": "fontes/originais/Shien.txt",
+      "sha256": "30677e9a9435be65bd71dc6fcdf9938fadddc875bc47afe7f04b4bc62ccad044",
+      "bytes": 3735
+    },
+    "Rudeus-Ryu.txt": {
+      "arquivo": "fontes/originais/Rudeus-Ryu.txt",
+      "sha256": "2810006feec1ef17be9eb63ebf2bbd7871ec6678bc9f2095dbfbf6e39a805032",
+      "bytes": 8684
+    }
+  }
+}
