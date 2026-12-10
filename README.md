@@ -1,8 +1,8 @@
 # Avatar RPG
 
-Base de conhecimento em formação, organizada a partir de quatro arquivos enviados pelo autor.
+Base de conhecimento em formação, organizada a partir de cinco arquivos enviados pelo autor.
 
-**Estado:** primeira importação. As três histórias foram aprovadas pelo mestre; publicação no repositório público autorizada. Nenhum conteúdo do projeto ChatGPT foi importado pelo link.
+**Estado:** base inicial ampliada com Osel, confirmado pelo mestre como personagem jogador e Avatar. As histórias de Sion, Shien e Rudeus já haviam sido aprovadas; publicação no repositório público autorizada. Nenhum conteúdo do projeto ChatGPT foi importado pelo link.
 
 ## Comece por aqui
 - [Instruções de trabalho](AGENTS.md)
@@ -12,6 +12,7 @@ Base de conhecimento em formação, organizada a partir de quatro arquivos envia
 - [Índice das fontes](fontes/INDICE.md)
 
 ## Material organizado
+- [Osel — Avatar e personagem jogador](personagens/Osel.md)
 - [Sion](personagens/Sion.md)
 - [Shien](personagens/Shien.md)
 - [Rudeus Ryu](personagens/Rudeus-Ryu.md)

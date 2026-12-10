@@ -20,6 +20,11 @@
       "arquivo": "fontes/originais/Rudeus-Ryu.txt",
       "sha256": "2810006feec1ef17be9eb63ebf2bbd7871ec6678bc9f2095dbfbf6e39a805032",
       "bytes": 8684
+    },
+    "Osel.txt": {
+      "arquivo": "fontes/originais/Osel.txt",
+      "sha256": "e9156412c1a9e065be9b8449002c6126bf7396cd077cd06868c7c9783a636004",
+      "bytes": 5149
     }
   }
 }
