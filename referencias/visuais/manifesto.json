@@ -1,0 +1,24 @@
+{
+  "consolidado_em": "2026-12-11",
+  "natureza": "Imagens geradas durante o refinamento autorizado; não são os anexos textuais originais.",
+  "arquivos": [
+    {
+      "arquivo": "referencias/visuais/planicie-espiritual-distante.png",
+      "bytes": 3474787,
+      "sha256": "62f0048cb1e7a932165d6fd4dfbf88b836e24dd134464dd2b1a3a4bb4acc6f55",
+      "estado": "Vista geral vigente"
+    },
+    {
+      "arquivo": "referencias/visuais/planicie-espiritual-proximo.png",
+      "bytes": 3264341,
+      "sha256": "607ae5ae57d488b7656814319a694f1e5be98220bcf5cf069a8381eec1583c44",
+      "estado": "Mesma planície com vilão próximo, fora do círculo"
+    },
+    {
+      "arquivo": "referencias/visuais/carta-do-espirito.png",
+      "bytes": 3845181,
+      "sha256": "d48ce009260b572ab32332a15c9577d66363826234dcc6c937aa393e9e232e95",
+      "estado": "Imagem preservada da carta, anterior à retirada da adaga; frase sobre lâmina pendente"
+    }
+  ]
+}

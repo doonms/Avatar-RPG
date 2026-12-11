@@ -28,7 +28,7 @@ Sektan e Tai Bai renegaram o mundo e fundaram [Makupor](Makupor.md).
 ## Isolamento e continuidade do Avatar
 Os dois descobriram uma forma de dobradores de terra viverem indefinidamente e passaram 300 anos na ilha. Sektan continuou infeliz, com culpa e remorso; às vezes sentia nojo de si por ser a Avatar. Decidiu encerrar a própria vida e escreveu uma carta fazendo Tai Bai prometer que guiaria o próximo Avatar.
 
-Após sua morte, Tai Bai encontrou o Avatar seguinte ainda bebê, acolheu-o e o criou como filho. Depois de um ano juntos, um espírito matou a criança diante de Tai Bai. Esse espírito será o vilão principal; nome, natureza específica, motivos e poderes ainda serão definidos pelo mestre.
+Após sua morte, Tai Bai encontrou o Avatar seguinte ainda bebê, acolheu-o e o criou como filho. Depois de um ano juntos, um espírito matou a criança diante de Tai Bai. Esse espírito será o vilão principal. Sua aparência e participação na cena atual foram detalhadas depois em [Espirito-Antagonista.md](../personagens/Espirito-Antagonista.md); ele declara ódio à humanidade na carta. Nome, origem, causa desse ódio e poderes ainda não foram definidos.
 
 Osel é a reencarnação imediatamente seguinte à criança.
 
@@ -36,3 +36,6 @@ Osel é a reencarnação imediatamente seguinte à criança.
 O título está confirmado, mas a origem, a natureza e o alcance da “Fome” ainda não foram explicados. A paz de Amek e o posterior caos do mundo são estados documentados; não foram definidos todos os acontecimentos que ligam um ao outro.
 
 A longevidade não implica invulnerabilidade. Não foram definidas datas absolutas, relação com a cronologia oficial de Avatar nem regras mecânicas.
+
+## Cena atual da campanha
+O grupo foi transportado ao Mundo Espiritual ao entrar numa biblioteca em busca de informações sobre os monges do quinto elemento. A situação foi preparada pelo mesmo espírito que matou a criança. A [cena da planície](../campanha/cenas/01-Planicie-Espiritual.md), a [carta](../campanha/cartas/Carta-do-Espirito.md) e as [imagens vigentes](../referencias/visuais/README.md) estão consolidadas. Não foram narrados seus desdobramentos.

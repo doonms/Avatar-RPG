@@ -38,3 +38,8 @@ Ainda não foi confirmado se Tai Bai já encontrou Osel ou sabe de sua identidad
 - Funcionamento da técnica de desarmar dobradores.
 
 A ausência da condição de Avatar no relato não é, por si só, contradição: o arquivo pode narrar apenas parte da história. Não inventar uma explicação para essa ausência.
+
+## Situação atual posterior à história de origem
+Osel está com os demais personagens jogadores no Mundo Espiritual, após o transporte ao entrarem na biblioteca em busca de informações sobre os monges do quinto elemento. Ver [ponto atual](../campanha/PONTO-ATUAL.md).
+
+O antagonista preparou uma carta dirigida ao Avatar, relacionando-o à criança assassinada. Ainda não foi narrado se Osel leu a carta, como reagiu ou o que já sabia sobre sua identidade. Não usar o texto da carta como prova de conhecimento prévio do personagem.

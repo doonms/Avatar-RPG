@@ -8,8 +8,15 @@ Repositório permanente do universo autoral **Avatar: A Era da Fome**. O autor q
 - Recebidos: Sion.txt, Shien.txt, Rudeus-Ryu.txt, modelos-de-formatação-do-scribe-pf2e.txt e, posteriormente, Osel.txt.
 - O mestre confirmou explicitamente a aprovação das três histórias nesta conversa. Elas compõem o cânone autoral aprovado; suas perspectivas e incertezas narrativas continuam atribuídas aos personagens.
 - O projeto ChatGPT foi indicado como outra fonte, mas seu conteúdo não pôde ser lido. Não presumir que o material daqui o representa integralmente.
-- Não há referências visuais nem sistema mecânico definidos. Há uma cronologia autoral relativa, consolidada em cenario/Cronologia.md; datas absolutas e relação com acontecimentos oficiais ainda não foram definidas.
+- Há referências visuais consolidadas em referencias/visuais/README.md; o sistema mecânico ainda não foi definido. Há uma cronologia autoral relativa, consolidada em cenario/Cronologia.md; datas absolutas e relação com acontecimentos oficiais ainda não foram definidas.
 - As definições posteriores do mestre sobre Amek, Sektan, Tai Bai e Makupor foram registradas em fontes/conversas/2026-12-10-era-da-fome.md por autorização explícita.
+
+## Ponto atual — consolidação de 2026-12-11
+**Começar por [campanha/PONTO-ATUAL.md](campanha/PONTO-ATUAL.md).** Os quatro jogadores estão no Mundo Espiritual: foram transportados ao entrar na biblioteca enquanto buscavam informações sobre os monges do quinto elemento. O mesmo espírito que matou o Avatar bebê preparou isso.
+
+A cena se passa numa planície verdejante habitada por espíritos, com um círculo de pedras envolvendo grama morta. Dentro há uma coluna de pedra estreita e alta, pequeno crânio infantil rachado e carta em vermelho-escuro. A adaga foi removida. O vilão é muito alto, esquelético cinzento e vermelho, e permanece fora do círculo. Duas vistas finais, distante e próxima, estão salvas no repositório.
+
+A carta humilha e ameaça o Avatar, declara ódio à humanidade e intenção de exterminá-la. As ameaças não comprovam poderes. O texto ainda menciona uma lâmina da versão anterior; essa adequação está pendente. Não foram narrados os desdobramentos da cena.
 
 ## Grupo confirmado
 - Sion, Shien e Rudeus foram confirmados como personagens jogadores da campanha.
@@ -29,7 +36,7 @@ Repositório permanente do universo autoral **Avatar: A Era da Fome**. O autor q
 - Após a morte de Amek, nasceu Sektan, Avatar da Terra. Ela e Tai Bai foram escravizados em combates numa divisão da Nação do Fogo. Ao despertar, ela destruiu o acampamento; não foi reconhecida como Avatar e foi julgada como assassina, num julgamento considerado justo por aquela nação.
 - Os dois fundaram Makupor, descobriram uma forma de dobradores de terra viverem indefinidamente e passaram 300 anos na ilha.
 - Infeliz, culpada e com remorso, Sektan encerrou a própria vida, deixando uma carta que fazia Tai Bai prometer guiar o próximo Avatar.
-- Tai Bai encontrou o sucessor do Fogo ainda bebê e o criou como filho. Após um ano juntos, um espírito matou a criança diante dele. Esse espírito será o vilão principal; seus detalhes ainda não foram definidos.
+- Tai Bai encontrou o sucessor do Fogo ainda bebê e o criou como filho. Após um ano juntos, um espírito matou a criança diante dele. Esse espírito será o vilão principal; sua aparência e a cena atual foram definidas em personagens/Espirito-Antagonista.md. Nome, origem e poderes continuam em aberto.
 - **Amek (Água) → Sektan (Terra) → criança ainda sem nome (Fogo) → Osel (Ar)**. Osel é o sucessor imediato da criança. Ainda não foi definido se Tai Bai já o encontrou ou conhece sua identidade.
 - O significado da Fome no título ainda não foi explicado. O método de longevidade, a causa da inacessibilidade por barco e o funcionamento das estátuas permanecem em aberto.
 

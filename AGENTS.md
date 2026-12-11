@@ -29,3 +29,10 @@
 - O mundo se chama Avatar: A Era da Fome. Consultar também cenario/A-Era-da-Fome.md e cenario/Cronologia.md quando o trabalho envolver sua história.
 - O usuário definiu que novos pontos devem ser refinados na conversa e só enviados ao repositório quando ele avisar. Não publicar automaticamente cada nova resposta.
 - Em 2026-12-10 ele autorizou registrar o conjunto discutido até “isso que mandei ate agora e definimos atualize nos arquivos”. Essa autorização não elimina a preferência por aguardar novo aviso nos refinamentos posteriores.
+
+## Retomada e referências vigentes — 2026-12-11
+- Para continuar a campanha, consultar campanha/PONTO-ATUAL.md e a cena em campanha/cenas/01-Planicie-Espiritual.md.
+- Antes de criar novas imagens da planície ou do antagonista, consultar referencias/visuais/README.md e os PNGs finais ali salvos. Essas referências substituem a ausência de visuais registrada na importação inicial.
+- A anatomia vigente do vilão é esquelética cinzenta e vermelha; o antigo desenho de piche com espiral e coroa foi substituído. Ele permanece fora do círculo.
+- Preservar a carta do mestre em campanha/cartas/Carta-do-Espirito.md. A referência à lâmina está registrada como pendência após a retirada da adaga.
+- A atualização autorizada em 2026-12-11 registra este conjunto. Continuar respeitando o pedido de refinar novos conteúdos na conversa até novo aviso para publicar.

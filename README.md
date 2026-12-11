@@ -2,9 +2,13 @@
 
 Base de conhecimento em formação, organizada a partir de cinco arquivos enviados pelo autor e das definições do mestre nesta conversa.
 
-**Estado:** origem de Makupor e sequência Amek → Sektan → criança do Fogo → Osel consolidadas como cânone autoral confirmado. Publicação desta atualização autorizada pelo mestre. Nenhum conteúdo do projeto ChatGPT foi importado pelo link.
+**Estado:** histórico do mundo e cena inicial na planície espiritual consolidados. Carta e duas imagens finais salvas no próprio repositório; publicação autorizada pelo mestre. Nenhum conteúdo do projeto ChatGPT foi importado pelo link.
 
 ## Comece por aqui
+- [Ponto atual da campanha](campanha/PONTO-ATUAL.md)
+- [Cena de chegada à planície](campanha/cenas/01-Planicie-Espiritual.md)
+- [Carta do antagonista](campanha/cartas/Carta-do-Espirito.md)
+- [Imagens e direção visual vigentes](referencias/visuais/README.md)
 - [Instruções de trabalho](AGENTS.md)
 - [Contexto e limites do conhecimento](CONTEXTO.md)
 - [Decisões](DECISOES.md)
@@ -12,6 +16,7 @@ Base de conhecimento em formação, organizada a partir de cinco arquivos enviad
 - [Índice das fontes](fontes/INDICE.md)
 
 ## Material organizado
+- [Espírito antagonista — nome ainda não definido](personagens/Espirito-Antagonista.md)
 - [Osel — Avatar e personagem jogador](personagens/Osel.md)
 - [Sion](personagens/Sion.md)
 - [Shien](personagens/Shien.md)

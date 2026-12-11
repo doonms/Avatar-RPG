@@ -49,3 +49,17 @@ Registrar aqui a resposta do autor, fonte e efeito da decisão. Se substituir um
 - O usuário pediu que o refinamento acontecesse na conversa, sem novas publicações até seu aviso.
 - Posteriormente autorizou este conjunto: “isso que mandei ate agora e definimos atualize nos arquivos”.
 - Esta autorização cobre as definições discutidas até essa mensagem. Novas ideias continuam em refinamento na conversa até novo pedido para atualizar os arquivos.
+
+## 2026-12-11 — Cena atual consolidada e autorizada para registro
+**Fonte:** [Conversa da cena inicial](fontes/conversas/2026-12-11-cena-inicial.md).
+- Os jogadores estão no Mundo Espiritual, transportados ao entrar na biblioteca enquanto buscavam informações sobre os monges do quinto elemento. O antagonista que matou o Avatar bebê preparou a situação.
+- Chegada a uma planície verdejante; área de grama morta cercada de pedras, com pedestal, crânio infantil e carta.
+- O mestre pediu carta sádica para humilhar e intimidar o Avatar e finalizou uma versão em quatro parágrafos. Último texto integral preservado sem reescrita.
+- Decisões posteriores superam a primeira composição: pedestal mais estreito e alto; crânio menor e apenas rachado; adaga removida; vilão mais alto e fora do círculo.
+- O espírito negro de piche com espiral e coroa foi substituído pela referência esquelética cinzenta e vermelha fornecida pelo mestre. Preservar rigorosamente a anatomia; versões amorfas foram rejeitadas.
+- Campo comum sem espíritos e acabamento excessivamente cartunesco foram rejeitados. A planície deve se parecer com o Mundo Espiritual de Avatar e conter espíritos visíveis.
+- Salvas duas vistas finais do mesmo cenário: vilão distante no canto direito e vilão próximo à borda externa direita. Imagens armazenadas no repositório, além da cópia no Pages.
+- A frase da carta sobre a lâmina antecede a retirada da adaga. Preservada como pendência, sem substituir palavras do mestre silenciosamente.
+- O vilão afirma querer exterminar humanos e se divertir perseguindo o Avatar. Suas ameaças de alcance e coleção não são confirmação independente de poderes ou vítimas adicionais.
+- A autorização “atualiza ai pra a gente não perder isso” cobre este refinamento. Novos conteúdos continuam na conversa até novo aviso.
+- O encerramento da elaboração da cena não estabelece saída dos personagens do Mundo Espiritual nem desdobramentos ainda não narrados.

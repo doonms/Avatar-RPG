@@ -14,6 +14,12 @@ Recebidas em 2026-12-10 por anexos nesta conversa. Originais preservados byte a 
 - [A Era da Fome — 2026-12-10](conversas/2026-12-10-era-da-fome.md): nome do mundo, Amek, tráfico humano secreto, Sektan, Tai Bai, origem e acesso de Makupor, longevidade, promessa, morte da criança do Fogo e sucessão imediata de Osel. Inclui os trechos autorais e o contexto das respostas curtas. Registro autorizado pelo mestre.
 - A transcrição foi criada a partir desta conversa, não de um arquivo enviado. O manifesto dos anexos permanece reservado aos cinco originais recebidos.
 
+## Cena atual e referências de 2026-12-11
+- [Registro da cena inicial](conversas/2026-12-11-cena-inicial.md): trechos autorais, chegada ao Mundo Espiritual, revisões do pedestal e do vilão, direção visual, autorização de publicação.
+- [Última carta integral enviada pelo mestre](../campanha/cartas/Carta-do-Espirito.md): texto preservado em quatro parágrafos, anterior à retirada visual da adaga.
+- [Imagens finais e guia visual](../referencias/visuais/README.md): carta e duas vistas da planície, armazenadas em PNG no repositório. [Manifesto próprio](../referencias/visuais/manifesto.json) separado dos cinco anexos textuais originais.
+- A referência esquelética cinzenta e vermelha foi anexada em linha pelo mestre, sem arquivo original recuperado separadamente ou autoria verificada; sua descrição e as composições finais estão preservadas.
+
 ## Fonte indicada, ainda não acessada
 Projeto ChatGPT: https://chatgpt.com/g/g-p-6ada15118984819187b9862cb8663b39-avateixons/project
 
