@@ -63,3 +63,8 @@ Registrar aqui a resposta do autor, fonte e efeito da decisão. Se substituir um
 - O vilão afirma querer exterminar humanos e se divertir perseguindo o Avatar. Suas ameaças de alcance e coleção não são confirmação independente de poderes ou vítimas adicionais.
 - A autorização “atualiza ai pra a gente não perder isso” cobre este refinamento. Novos conteúdos continuam na conversa até novo aviso.
 - O encerramento da elaboração da cena não estabelece saída dos personagens do Mundo Espiritual nem desdobramentos ainda não narrados.
+
+## Consolidação autorizada — 2026-12-11: biblioteca e regiões
+O mestre pediu “atualize agora no gituhub”. Registrar definições sobre a Era da Fome, monges, perda da tartaruga, vibração, amiga atingida e pistas indiretas da biblioteca. Preservar os dez excertos e nove encontros já preparados com suas imagens, mantendo propostas identificadas. Não narrar resultados dos jogadores.
+
+O mestre confirmou: “essas ilhas são a nação do fogo”. Essa identidade regional é cânone autoral. Os encontros polar e vulcânicos ainda serão elaborados depois deste registro. A provocação da carta não contradiz a investigação dos monges; a menção à lâmina segue pendente após a remoção visual da adaga.

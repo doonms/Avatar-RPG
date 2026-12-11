@@ -30,3 +30,11 @@ Base de conhecimento em formação, organizada a partir de cinco arquivos enviad
 - [Guia do modelo Scribe](referencias/Scribe.md)
 
 Os originais estão em fontes/originais. As sínteses não substituem os textos recebidos. Nenhuma regra mecânica ou informação oficial externa foi acrescentada.
+
+## Biblioteca e encontros ilustrados
+- [Dez excertos e manuais](biblioteca/README.md)
+- [Três encontros do deserto e seis da mata vermelha](campanha/encontros/README.md)
+- [Monges do quinto elemento e vibração](faccoes/Monges-do-Quinto-Elemento.md)
+- [Regiões e mapas](cenario/Regioes-e-Mapas.md)
+
+Novas cenas e NPCs estão marcados como propostas. A fome, a história dos monges e a identificação do arquipélago como Nação do Fogo são decisões autorais.

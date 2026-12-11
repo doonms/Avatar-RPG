@@ -38,7 +38,7 @@ A carta humilha e ameaça o Avatar, declara ódio à humanidade e intenção de 
 - Infeliz, culpada e com remorso, Sektan encerrou a própria vida, deixando uma carta que fazia Tai Bai prometer guiar o próximo Avatar.
 - Tai Bai encontrou o sucessor do Fogo ainda bebê e o criou como filho. Após um ano juntos, um espírito matou a criança diante dele. Esse espírito será o vilão principal; sua aparência e a cena atual foram definidas em personagens/Espirito-Antagonista.md. Nome, origem e poderes continuam em aberto.
 - **Amek (Água) → Sektan (Terra) → criança ainda sem nome (Fogo) → Osel (Ar)**. Osel é o sucessor imediato da criança. Ainda não foi definido se Tai Bai já o encontrou ou conhece sua identidade.
-- O significado da Fome no título ainda não foi explicado. O método de longevidade, a causa da inacessibilidade por barco e o funcionamento das estátuas permanecem em aberto.
+- A Fome se consolidou durante os 300 anos de ausência de Sektan: guerras, conflitos humanos/espíritos e secas; comida dez vezes mais cara. No início da aventura, o grupo descobriu exploração de espíritos aprisionados para fertilidade e pesca. O desfecho permanece em aberto. O método de longevidade, a causa da inacessibilidade por barco e o funcionamento das estátuas permanecem em aberto.
 
 ## Convenções de conhecimento
 - **Oficial:** informação do universo publicado de Avatar, com fonte identificada. Nenhuma fonte oficial externa foi consultada nesta etapa.
@@ -49,3 +49,10 @@ A carta humilha e ameaça o Avatar, declara ódio à humanidade e intenção de 
 - **Referência técnica:** instrução de ferramenta ou modelo de apresentação, separada da ficção.
 
 Consulte PENDENCIAS.md antes de resolver lacunas e DECISOES.md antes de alterar definições.
+
+## Atualização: monges, biblioteca e regiões
+Consultar [Monges do quinto elemento](faccoes/Monges-do-Quinto-Elemento.md) e [regiões e mapas](cenario/Regioes-e-Mapas.md). São dobradores de ar que usam vibração, saqueiam por recursos depois da morte da tartaruga-leão, e sabem restaurar os membros atingidos por suas técnicas. Uma amiga do Avatar foi atingida.
+
+Os personagens buscavam informações sobre esses monges, sem conhecer o vilão. A armadilha estava preparada para a entrada do Avatar na biblioteca; o “começou a procurar por mim” da carta é provocação deliberada, não o motivo real da visita.
+
+Consultar [catálogo de materiais](biblioteca/README.md) e [encontros](campanha/encontros/README.md). Textos de livros são testemunhos internos e propostas de apresentação; NPCs, itinerários e resultados de encontros novos continuam propostas. O último arquipélago enviado é a **Nação do Fogo**, por confirmação do mestre.

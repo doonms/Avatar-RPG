@@ -33,14 +33,14 @@ A composição do grupo está confirmada. O início de todos em Makupor permanec
 - **Makupor:** causa da inacessibilidade por barco; regras de visitantes e saída; funcionamento das estátuas. A entrada de crianças por caravanas de bisões e a permanência após crescer estão resolvidas.
 - **Julgamento de Sektan:** foi justo para a Nação do Fogo; forma jurídica e responsáveis ainda não definidos. Ela não foi reconhecida como Avatar.
 - **Zuhai:** não foi confirmado se comandava o acampamento de Sektan e Tai Bai.
-- **Fome:** título confirmado, sem definição da fome ou de sua origem.
+- **Fome — resolvida:** guerras, conflitos humanos/espíritos, secas e fome durante a ausência de Sektan; comida 10× mais cara. Falta saber o desfecho do episódio dos espíritos usados para fertilidade e pesca.
 - **Sucessor do Fogo:** nome e idade exata ainda não definidos. Um ano juntos significa duração da convivência com Tai Bai, não necessariamente idade na morte.
 - **Cronologia:** datas absolutas, idade atual de Tai Bai e detalhes entre os eventos permanecem abertos. Amek morreu antes de Sektan nascer; não há conflito de simultaneidade entre esses Avatares.
 
 ## Cena atual — pendências de continuidade
 - **Carta e lâmina:** o mestre retirou a adaga da cena depois de finalizar a carta, que ainda diz “Reconhece o crânio sob a lâmina?”. Texto e imagem originais preservados. Possível ajuste editorial futuro: “Reconhece esse crânio?”. É proposta, não revisão aplicada.
-- **Biblioteca:** nome, localização e mecanismo do transporte ainda não definidos.
-- **Monges do quinto elemento:** quem são, o que o grupo já sabe, o significado do termo e o motivo da busca ainda não detalhados. Não presumir uma quinta dobra definida.
+- **Biblioteca:** localização definida no mapa do deserto, no complexo assinalado pelo mestre. Nome e funcionamento do transporte ainda em aberto; gatilho confirmado: entrada do Avatar.
+- **Monges — definidos:** ver faccoes/Monges-do-Quinto-Elemento.md. Permanecem em aberto nome da amiga atingida, membro afetado, posição da companhia da Nação do Fogo e limites mecânicos da vibração.
 - **Círculo e grama morta:** função, origem e efeitos desconhecidos. O vilão permanece fora por decisão de cena; não foi confirmada barreira que o impeça de entrar.
 - **Crânio:** apresentado na carta como da encarnação anterior, sem autenticação independente narrada.
 - **Carta e poderes:** coleção de cabeças e capacidade de localizar o Avatar em qualquer lugar são alegações do vilão; apenas uma vítima Avatar foi confirmada.
@@ -53,3 +53,9 @@ A composição do grupo está confirmada. O início de todos em Makupor permanec
 Na leitura dos quatro personagens, não foi identificada contradição direta entre suas histórias. A condição de Avatar de Osel é um acréscimo explícito do mestre, não uma informação presente no arquivo. Há ambiguidades internas e lacunas, registradas acima. Não houve comparação com o projeto ChatGPT nem auditoria contra fontes oficiais externas, pois esses conteúdos não foram consultados.
 
 Perguntar apenas o necessário para o próximo trabalho e incorporar respostas antes de repetir perguntas.
+
+## Continuidade regional
+- O arquipélago vulcânico é a Nação do Fogo, confirmado pelo mestre. Nomes locais e encontros novos permanecem propostas.
+- Filiação nacional da mata vermelha e identificação Norte/Sul do mapa polar ainda não definidas.
+- A intenção original da busca e a provocação da carta estão esclarecidas: a trupe não sabia do antagonista, que preparou a armadilha para quando o Avatar entrasse na biblioteca.
+- As recuperações relatadas pelo livro não provam cura espontânea; o mestre definiu que restaurar o dano exige vibração.

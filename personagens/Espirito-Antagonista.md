@@ -29,3 +29,6 @@ As afirmações de que o encontrará em qualquer lugar e de uma coleção de cab
 
 ## Em aberto
 Nome, origem espiritual, causa do ódio, poderes e limites, vínculo com a Fome do título, motivo específico para preparar esta cena, função do círculo e dos monges do quinto elemento.
+
+## Armadilha e provocação — esclarecimento do mestre
+O grupo visitou a biblioteca para investigar os monges do quinto elemento e não sabia deste espírito. Ele preparou a armadilha para quando o Avatar entrasse na biblioteca. Dizer na carta que Osel começou a procurá-lo é provocação deliberada. A coincidência existe na perspectiva do grupo, não significa que a armadilha era aleatória.

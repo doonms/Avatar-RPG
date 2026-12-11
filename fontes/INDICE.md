@@ -24,3 +24,9 @@ Recebidas em 2026-12-10 por anexos nesta conversa. Originais preservados byte a 
 Projeto ChatGPT: https://chatgpt.com/g/g-p-6ada15118984819187b9862cb8663b39-avateixons/project
 
 A tentativa de abertura foi bloqueada por falha técnica. Nenhuma conversa, arquivo, decisão ou imagem desse projeto foi importada pelo link. Os cinco anexos e as confirmações explícitas do mestre nesta conversa são as fontes desta versão.
+
+## Biblioteca e regiões — 2026-12-11
+- [Definições do mestre e autorização](conversas/2026-12-11-monges-biblioteca-e-regioes.md)
+- [Mapas originais do deserto](mapas/Mapas_Avatar_Leve-6.pdf) e [mata vermelha](mapas/Mapas_Avatar_Leve-8.pdf)
+- [Dez excertos ilustrados](../biblioteca/README.md)
+- [Nove encontros ilustrados propostos](../campanha/encontros/README.md)

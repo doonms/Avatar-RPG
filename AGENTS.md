@@ -36,3 +36,10 @@
 - A anatomia vigente do vilão é esquelética cinzenta e vermelha; o antigo desenho de piche com espiral e coroa foi substituído. Ele permanece fora do círculo.
 - Preservar a carta do mestre em campanha/cartas/Carta-do-Espirito.md. A referência à lâmina está registrada como pendência após a retirada da adaga.
 - A atualização autorizada em 2026-12-11 registra este conjunto. Continuar respeitando o pedido de refinar novos conteúdos na conversa até novo aviso para publicar.
+
+## Biblioteca, fome e regiões — consolidação posterior de 2026-12-11
+- Consultar faccoes/Monges-do-Quinto-Elemento.md, cenario/Regioes-e-Mapas.md, biblioteca/README.md e campanha/encontros/README.md conforme o assunto.
+- A Fome já foi definida; os monges também. Não repetir perguntas resolvidas em documentos antigos.
+- O arquipélago vulcânico enviado pelo mestre representa a Nação do Fogo.
+- Preservar o estilo dos livros: manual antigo de influência chinesa, papel levemente amarelado, tinta e ilustrações pretas, texto em português, pistas discretas entre outros assuntos.
+- Para encontros regionais novos, usar o estilo visual da animação de Avatar: contornos limpos, cel shading e fundos pintados à mão, conforme pedido do mestre.

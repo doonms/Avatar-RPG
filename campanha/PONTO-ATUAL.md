@@ -21,6 +21,9 @@ O antagonista está à frente dos personagens, **fora do círculo**, fisicamente
 O mestre encerrou o refinamento desta cena e pediu para salvá-la. Não foi narrada aqui a reação dos jogadores, um combate, a leitura efetiva da carta, a saída do Mundo Espiritual ou a próxima cena. A expressão de que “saímos da cena inicial” não basta para inventar esses acontecimentos.
 
 ## O que permanece desconhecido
-A biblioteca ainda não tem nome ou localização registrados; os monges do quinto elemento, o significado desse termo e os motivos da busca ainda não foram detalhados. Não presumir que exista uma quinta dobra definida apenas por essa menção.
+A biblioteca fica no complexo assinalado pelo mestre no mapa do deserto. Uma amiga do Avatar foi atingida por vibração, técnica dos monges do quinto elemento, motivando a investigação. Ver [facção](../faccoes/Monges-do-Quinto-Elemento.md). O grupo ainda não conhecia o antagonista: ele preparou a armadilha para a entrada do Avatar; a carta provoca ao fingir que era o alvo da busca.
 
 O círculo é um limite visual estabelecido. Sua origem e seus efeitos não foram definidos: o vilão estar fora dele não comprova uma barreira mágica ou incapacidade de entrar.
+
+## Materiais preparados depois desta cena
+Foram preparados [dez excertos de biblioteca](../biblioteca/README.md), [três encontros no deserto e seis na mata vermelha](encontros/README.md), com imagens. São propostas de condução; não confirmam acontecimentos jogados. Os seis encontros do mapa polar e os seis da Nação do Fogo foram solicitados e estão pendentes de elaboração neste registro.

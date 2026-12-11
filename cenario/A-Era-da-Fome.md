@@ -33,7 +33,13 @@ Após sua morte, Tai Bai encontrou o Avatar seguinte ainda bebê, acolheu-o e o 
 Osel é a reencarnação imediatamente seguinte à criança.
 
 ## Limites atuais
-O título está confirmado, mas a origem, a natureza e o alcance da “Fome” ainda não foram explicados. A paz de Amek e o posterior caos do mundo são estados documentados; não foram definidos todos os acontecimentos que ligam um ao outro.
+## A Era da Fome — definição posterior do mestre
+Durante os 300 anos em que Sektan abandonou o restante do mundo, conflitos entre humanos e entre humanos e espíritos se multiplicaram. Houve guerras, secas e fome. **A comida custa dez vezes mais** em relação ao preço de referência anterior à crise; não aplicar esse multiplicador automaticamente a todos os bens ou salários.
+
+No início da aventura, os personagens descobriram pessoas que aprisionavam espíritos para usá-los como “baterias” de fertilidade da terra e de pesca. O desfecho desse episódio ainda não foi informado: não presumir que os prisioneiros tenham sido libertados.
+
+A cronologia relaciona a crise ao período de ausência da Avatar; não estabelece que ela, sozinha, causou cada guerra ou seca.
+
 
 A longevidade não implica invulnerabilidade. Não foram definidas datas absolutas, relação com a cronologia oficial de Avatar nem regras mecânicas.
 

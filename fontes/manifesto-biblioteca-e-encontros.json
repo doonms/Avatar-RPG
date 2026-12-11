@@ -1,0 +1,149 @@
+{
+  "data": "2026-12-11",
+  "estado": "Imagens finais e PDFs originais; propostas de mesa preservadas.",
+  "arquivos": [
+    {
+      "path": "biblioteca/imagens/anatomia-dos-espiritos.png",
+      "sha": "d545d27e1a0f62b384e6f2f1d23783b378da4570",
+      "sha256": "f67716dc33632b3846f40408e652614c2c522b9374192fd614323abd46ae1114",
+      "byte_size": 3659701,
+      "ref": "library-file:fde1_bGliZmlsZV9oT3BWQnU1OTFNdHFpeEZ3ZC1rQzF3_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/tartarugas-leao.png",
+      "sha": "83c5887e0f753e4f594d8942bd20e987a4c48165",
+      "sha256": "b6e4a0c3055e2def5e9d9283f68f560182c0d601baa098a370462c33d7cc0cd8",
+      "byte_size": 4021073,
+      "ref": "library-file:fde1_bGliZmlsZV9pSU1YRnFnQ1hIY013QzdqN3h3TGNn_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/ervas-e-venenos.png",
+      "sha": "5435a83151e4d1a19bb5bb6301c36b0db89c639c",
+      "sha256": "5002cd992af95a5cf1ddeadffee2c5638e74cb2da189cb75d48cfe250bb57a21",
+      "byte_size": 3704166,
+      "ref": "library-file:fde1_bGliZmlsZV9Bam9PS2V0dy0yb2U1cnFRT29TTDln_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/paisagens-de-omashu.png",
+      "sha": "c2a1ade52381f3bc8251c66ed6d5b1bfc1a96d67",
+      "sha256": "09398303a084510927dc2e6abb8cf5ab0414556cce0ac2281ca472d8eaca4090",
+      "byte_size": 3529098,
+      "ref": "library-file:fde1_bGliZmlsZV9ZZ3N3ZTdBZlBqMk5GVmV2cm5MV0dn_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/rotas.png",
+      "sha": "d3cd6518d525037a2d6b186eb3a7176b6136bd1a",
+      "sha256": "2dfd8b35d6f40c0d1ea2bc6d6cd31caa9a2c94541d69bfac6cb8c8a8675b603f",
+      "byte_size": 3748861,
+      "ref": "library-file:fde1_bGliZmlsZV9uVGcwTjZ0c1dMUlVUVnk5QW5BUWZR_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/sinais.png",
+      "sha": "cb63e8f5ea282a914a870968c632aae4cdc5d47d",
+      "sha256": "51e779dad066f290e761c0f2031296d85f860131b17fea76c69a50d8fa4e3ca1",
+      "byte_size": 3765698,
+      "ref": "library-file:fde1_bGliZmlsZV9nb0duZkJpN212V0psUmx5VHY0SkdB_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/viajante.png",
+      "sha": "ceef480e5abafce538698eb83f6f76e5292edb9e",
+      "sha256": "cd5bde43aadd8494124b7e98e0aa30f709eb1f65ec141d4b33dfc4ee5405e78a",
+      "byte_size": 3737341,
+      "ref": "library-file:fde1_bGliZmlsZV9ObFZfS2VaRmZtb1k5RktNR2FYa2Jn_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/mantimentos.png",
+      "sha": "3654c30d441b6ca0da1323d338d756bebbb1e089",
+      "sha256": "6c01998692e6e36424e710b581ebe2769fdee6f53e50ff098b4108fb54772d46",
+      "byte_size": 3802145,
+      "ref": "library-file:fde1_bGliZmlsZV9WMUx3RkpzNnd6MTFTRmpfdHVJZkR3_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/cordas.png",
+      "sha": "707b2be2754956e5688d78a5c44c06fed2230bda",
+      "sha256": "a5c4d8ead2bebd7dda81212c9a8a258874e7035f73a290ad3ff321db8061eb6c",
+      "byte_size": 3643742,
+      "ref": "library-file:fde1_bGliZmlsZV8tdWhPSXV4ZzZ6VWx1R243T1l0RFhR_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "biblioteca/imagens/hospitalidade.png",
+      "sha": "810608e6120790ab59ae9078fcbf4a7bcb325bb7",
+      "sha256": "f1751b587d66372f6d6359dc2b76e7839863d3b82d759d27de51bfc5e49dd4e7",
+      "byte_size": 3963369,
+      "ref": "library-file:fde1_bGliZmlsZV9qUVEzOW04WTQ0dmg3dmhRWkdhS2Jn_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/deserto/imagens/ultima-carroca.png",
+      "sha": "184ef2a9d76d0cb4b3a95c0c5cb3f8c737e2d1c1",
+      "sha256": "fa25425630b7dcfabdf2db5ac5a62277e38b201fbad042f5a0e78e6f2a80d413",
+      "byte_size": 2833635,
+      "ref": "library-file:fde1_bGliZmlsZV9uT3pacUNfVlZzWS15WXV4c0g0T3lR_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/deserto/imagens/comida-do-outro-lado.png",
+      "sha": "317f3f49a3491494dc7fed6b112ea3b6ed19eb6a",
+      "sha256": "6e1bbce9e65e3d55738c06ac00dd9f4a904617b22342459703442d562aa224a7",
+      "byte_size": 2947898,
+      "ref": "library-file:fde1_bGliZmlsZV9sY0hxTmg1VkFIQ0M3QW9tOFY3MjFR_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/deserto/imagens/canal.png",
+      "sha": "96eff13d1751eddef5f01be53e08d08cfc171e81",
+      "sha256": "f8223fb84c993a49de278f2b335c16d51a771d4b7377969dc6feebf07c5ecb4a",
+      "byte_size": 3210737,
+      "ref": "library-file:fde1_bGliZmlsZV9EcEtRVGxXc29IYmR4R1FiM1VXV1R3_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/mata-vermelha/imagens/balsa.png",
+      "sha": "ec5e0823b71c2d4358d675f5dd899890eb92003c",
+      "sha256": "b6a6bd155715f5f83b6f52a28770025f01cdb74612a03818f6efc85c002551e9",
+      "byte_size": 2684395,
+      "ref": "library-file:fde1_bGliZmlsZV9XRFZKeEt1bFRmYlJQNGxMbjJCZE9B_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/mata-vermelha/imagens/reservatorio.png",
+      "sha": "343cfccb36a97945145865ed60fe34ec79b661d0",
+      "sha256": "1130127cee7f7a5e269818c7771e6107df80f0602480889454611ea64dab9195",
+      "byte_size": 2311946,
+      "ref": "library-file:fde1_bGliZmlsZV9ZaWt0NHA4TUUxUW50QTlwN1piaTF3_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/mata-vermelha/imagens/armazem.png",
+      "sha": "7eee5d8875f9ff7b4bb12e579787f60dfae0a295",
+      "sha256": "233feda6f25488dbdf8cd75b3e9a64b91b182b3088698283ec2f080670af5949",
+      "byte_size": 2446480,
+      "ref": "library-file:fde1_bGliZmlsZV9NV19KaC1ldE85bzRnSndNSDBLZHVB_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/mata-vermelha/imagens/mascaras.png",
+      "sha": "e9e0f686dd9c76f6d8235f672b5fc25182af339e",
+      "sha256": "7b1c2b28dc6e4f17a7a7806db15446b1e0697e6f4c1898ef658f16534cbeec04",
+      "byte_size": 2253283,
+      "ref": "library-file:fde1_bGliZmlsZV9BNjYyWVhVZUZfQXZ6bVgwUndVSXJR_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/mata-vermelha/imagens/mata.png",
+      "sha": "ef903abd57bdd3dc97ebe7f81bac2ebb1f73ddb8",
+      "sha256": "a010439f5dcea5f5f43b02917116346a04a334d3944be7cdee0b827437b8646e",
+      "byte_size": 2647333,
+      "ref": "library-file:fde1_bGliZmlsZV9tNXVuWG41NFE0NFo5Z0hoRjFFcWJB_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "campanha/encontros/mata-vermelha/imagens/ausentes.png",
+      "sha": "bf84878da6626067fde1c6b9077bd2332b6b4dd2",
+      "sha256": "65731f51b18039b8bd987404d60f2570b4b0e7b3b20b3e900030e36d5f443cf2",
+      "byte_size": 2363032,
+      "ref": "library-file:fde1_bGliZmlsZV95eGoxNXJEUUEwODNuYkYyWTNZck9n_FileDrive_365f2a02d2948191b2b1cb4212932121"
+    },
+    {
+      "path": "fontes/mapas/Mapas_Avatar_Leve-6.pdf",
+      "sha": "74fa066c201de4c042f401ef9b6e1e08443f5c2b",
+      "byte_size": 3134661
+    },
+    {
+      "path": "fontes/mapas/Mapas_Avatar_Leve-8.pdf",
+      "sha": "648a1a632b3a444540e6fecc0e9aeeee3981d805",
+      "byte_size": 3221048
+    }
+  ]
+}

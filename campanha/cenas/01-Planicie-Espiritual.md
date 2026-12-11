@@ -43,3 +43,6 @@ O assassinato do Avatar bebê já foi confirmado pelo mestre. A carta não confi
 - Autenticidade do objeto exibido como crânio da encarnação anterior ainda não recebeu confirmação independente da alegação do vilão.
 - Natureza e função das pedras, causa da grama morta, restrições de entrada ou saída e objetivo imediato do transporte não definidos.
 - Não atribuir hostilidade aos outros espíritos ou conhecimento da história aos personagens sem confirmação.
+
+## Esclarecimento posterior do mestre
+A busca era pelos monges e motivada por uma amiga do Avatar atingida pela vibração. O grupo não conhecia o antagonista. A armadilha foi deixada para quando o Avatar entrasse na biblioteca; a frase que o acusa de procurá-lo é provocação deliberada. Isso não autentica o crânio nem define a mecânica do transporte.
